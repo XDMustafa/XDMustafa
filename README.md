@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="468" height="96" viewBox="0 0 468 96" role="img" aria-label="حمایت مالی با کافی بده">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#141821" />
-      <stop offset="100%" stop-color="#1e2433" />
-    </linearGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="467" height="95" rx="12" fill="url(#bg)" stroke="#334155" />
-  <rect x="20" y="22" width="52" height="52" rx="10" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45" />
-  <path d="M36 39h20v12a9 9 0 0 1-9 9h-2a9 9 0 0 1-9-9V39zm20 3h3a4 4 0 0 1 0 8h-3" fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="444" y="42" text-anchor="end" fill="#f8fafc" font-family="Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="700">حمایت از پروژه‌ها و نوت‌بوک‌ها</text>
-  <text x="444" y="66" text-anchor="end" fill="#94a3b8" font-family="Vazirmatn, Tahoma, sans-serif" font-size="12.5">coffeebede.com/musi — یک قهوه مهمانم کنید</text>
-</svg>
+<a href="https://www.coffeebede.com/musi" target="_blank" rel="noopener"><img src="https://www.coffeebede.com/banner.svg?u=musi&bg=000000&fg=da8816&sub=ffffff&mbg=da8816&mfg=1a120b&cbg=000000&cfg=da8816&bd=da8816&size=l&bw=3&text=%D8%AA%D8%A7%20%D8%A7%DB%8C%D9%86%D8%AC%D8%A7%20%D8%A7%D9%88%D9%85%D8%AF%DB%8C%20%DB%8C%D9%87%20%DA%A9%D9%85%DA%A9%DB%8C%20%D8%A7%D9%85%20%D8%A8%DA%A9%D9%86" width="728" height="120" alt="برام یه قهوه بخر" /></a>
